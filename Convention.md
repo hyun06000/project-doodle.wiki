@@ -20,3 +20,25 @@
         `EDA.ipynb`, `Dataloader class`, `Invalid values -> Invalid type`, `to ../utility` 
   
     ex) `[Add] new file : EDA.ipynb`, `[Move] utils : to "../utility"` 
+  
+# Code convention  
+## Variable naming  
+- 변수명은 명사구로 표현합니다.  
+- `snake_case`를 사용합니다.  
+- 필요한 경우 자료형의 약어를 접미사로 붙여줍니다.  
+- python의 경우 보안을 위한 경우가 아닌 경우 `_` 혹은 `__`를 접미사로 사용하지 않습니다.  
+  
+## Function naming
+- 함수명은 명령형 동사구로 표현합니다.
+- `snake_case`를 사용합니다.  
+- `boolean`을 리턴하는 경우 `is_`를 사용하여 시작합니다.
+        ex) `is_existing_user_name`  
+- `lambda function`의 명시적 선언은 지양하지만 필요한 경우 `_fn`을 이용하여 끝냅니다.
+        ex) norm_fn = lambda x : (x-min)/(max-min)  
+
+## Class naming
+- 클래스 이름은 행위자로 정하며 `er` 혹은 `or`로 끝나도록 합니다.
+        ex) `GameGenerator`, `ModelTrainer`
+- 클래스의 이름은 `PascalCase`를 사용합니다.
+- 인스턴스의 이름은 `callable`객체의 경우 function naming을 그렇지 않은 경우 variable naming을 따릅니다.
+- 메소드의 이름은 function naming을 따릅니다.
