@@ -22,6 +22,9 @@
     ex) `[Add] new file : EDA.ipynb`, `[Move] utils : to "../utility"` 
   
 # Code convention  
+## Common
+- 선언과 호출을 같은 파일에서 하지 않습니다.
+- 파이썬의 경우 패키지의 시작을 `__init__.py`로 명시하여 작성합니다.
 ## Variable naming  
 - 변수명은 명사구로 표현합니다.  
 - `snake_case`를 사용합니다.  
