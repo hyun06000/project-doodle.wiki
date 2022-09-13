@@ -1,6 +1,6 @@
 프로젝트의 원활한 협업을 위한 convention을 정의한 페이지 입니다.
 
-# Git conbention
+# Git convention
 ## Branch convention
 - 브랜치 이름은 `kebab-case`로 작성합니다.  
 - `<phase> - <role> - <name>`의 형태로 작성합니다.  
